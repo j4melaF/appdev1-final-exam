@@ -1,0 +1,129 @@
+/* Global styles including Todos page styles moved here */
+/* Styles for Todos page */
+.todos-page {
+	font-family: Arial, sans-serif;
+	padding: 20px;
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.todos-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.todos-title {
+	margin: 0;
+	font-size: 28px;
+}
+
+.todos-meta {
+	text-align: right;
+}
+
+.todos-datetime {
+	font-size: 14px;
+	color: #666;
+}
+
+.todos-mode {
+	margin-top: 6px;
+}
+
+.todos-form {
+	margin-top: 20px;
+	display: flex;
+	gap: 8px;
+}
+
+.todo-input {
+	flex: 1;
+	padding: 8px 12px;
+	font-size: 16px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.todo-btn {
+	padding: 8px 12px;
+	background: #0066cc;
+	color: white;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.todo-btn:hover {
+	filter: brightness(0.95);
+}
+
+.error-msg {
+	margin-top: 12px;
+	color: red;
+}
+
+#myUnOrdList {
+	margin-top: 20px;
+}
+
+.todo-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.todo-item {
+	display: flex;
+	align-items: center;
+	padding: 8px 0;
+	border-bottom: 1px solid #eee;
+}
+
+.todo-item input[type="checkbox"] {
+	width: 16px;
+	height: 16px;
+}
+
+.todo-content {
+	flex: 1;
+	margin-left: 12px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.todo-title {
+	word-break: break-word;
+}
+
+.todo-actions button {
+	margin-left: 8px;
+}
+
+.edit-form {
+	display: flex;
+	gap: 8px;
+}
+
+.edit-input {
+	flex: 1;
+	padding: 6px 8px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.btn {
+	padding: 6px 10px;
+	border-radius: 4px;
+	border: 1px solid #ccc;
+	background: #f6f6f6;
+	cursor: pointer;
+}
+
+.btn-danger {
+	color: white;
+	background: #d9534f;
+	border-color: #d43f3a;
+}
+
